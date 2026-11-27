@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Asistente virtual accesible de NEXUS AI.">
+    <title>Asistente virtual | NEXUS AI</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido principal
+    </a>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            NEXUS<span> AI</span>
+        </a>
+
+        <nav aria-label="Navegación principal">
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="asistente.html" aria-current="page">Asistente IA</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html">Iniciar sesión</a></li>
+            </ul>
+        </nav>
+
+        <div class="accessibility">
+
+            <button type="button" id="theme-toggle">
+                Modo oscuro
+            </button>
+
+            <button type="button" id="increase-text"
+                aria-label="Aumentar tamaño del texto">
+                A+
+            </button>
+
+            <button type="button" id="reset-text"
+                aria-label="Restablecer tamaño del texto">
+                A
+            </button>
+
+        </div>
+
+    </header>
+
+    <main id="contenido" class="assistant-page" tabindex="-1">
+
+        <section class="page-heading">
+
+            <p class="eyebrow">TECNOLOGÍA INTELIGENTE</p>
+
+            <h1>Tu asistente virtual</h1>
+
+            <p>
+                Explora nuevas ideas, organiza tus actividades
+                y mejora tu productividad con NEXUS AI.
+            </p>
+
+        </section>
+
+        <div class="assistant-layout">
+
+            <aside class="suggestions" aria-labelledby="sugerencias">
+
+                <h2 id="sugerencias">Explora posibilidades</h2>
+
+                <p>Selecciona una pregunta para comenzar.</p>
+
+                <button type="button" class="suggestion-btn"
+                    data-question="¿Cómo puedo organizar mi día?">
+                    Organizar mi día
+                </button>
+
+                <button type="button" class="suggestion-btn"
+                    data-question="¿Qué es la inteligencia artificial?">
+                    Aprender sobre IA
+                </button>
+
+                <button type="button" class="suggestion-btn"
+                    data-question="¿Cómo mejorar mi productividad?">
+                    Mejorar mi productividad
+                </button>
+
+                <button type="button" class="suggestion-btn"
+                    data-question="¿Qué es la accesibilidad digital?">
+                    Accesibilidad digital
+                </button>
+
+                <p class="demo-note">
+                    Prototipo académico con respuestas simuladas.
+                </p>
+
+            </aside>
+
+            <section class="chat-panel" aria-labelledby="chat-title">
+
+                <div class="chat-header">
+
+                    <span class="chat-avatar" aria-hidden="true">AI</span>
+
+                    <div>
+                        <h2 id="chat-title">NEXUS Assistant</h2>
+                        <p>Asistente virtual de demostración</p>
+                    </div>
+
+                </div>
+
+                <div id="chat-messages"
+                    class="chat-messages"
+                    role="log"
+                    aria-label="Historial de conversación"
+                    aria-live="polite"
+                    tabindex="0">
+
+                    <article class="message bot-message">
+
+                        <h3>NEXUS AI</h3>
+
+                        <p>
+                            ¡Hola! Soy tu asistente virtual.
+                            ¿En qué puedo ayudarte hoy?
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <form id="chat-form" class="chat-form" novalidate>
+
+                    <label for="question">
+                        Escribe tu consulta
+                    </label>
+
+                    <p id="question-help">
+                        Ingresa una pregunta de al menos 3 caracteres.
+                    </p>
+
+                    <textarea
+                        id="question"
+                        name="question"
+                        rows="3"
+                        maxlength="500"
+                        minlength="3"
+                        required
+                        aria-describedby="question-help question-error"
+                        placeholder="¿En qué puedo ayudarte?"></textarea>
+
+                    <p id="question-error"
+                        class="error-message"
+                        role="alert"></p>
+
+                    <div class="chat-actions">
+
+                        <button type="submit" class="btn primary">
+                            Enviar mensaje
+                        </button>
+
+                        <button type="button" id="read-response"
+                            class="outline-btn">
+                            Leer respuesta
+                        </button>
+
+                        <button type="button" id="stop-reading"
+                            class="outline-btn">
+                            Detener lectura
+                        </button>
+
+                        <button type="button" id="clear-chat"
+                            class="outline-btn">
+                            Limpiar chat
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+        </div>
+
+        <p id="access-status" class="sr-only" role="status"></p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NEXUS AI | Proyecto académico</p>
+        <p>Innovación tecnológica y accesibilidad digital.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEXUS AI, asistente inteligente accesible para organizar tus actividades.">
+    <title>Inicio | NEXUS AI</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido principal
+    </a>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            NEXUS<span> AI</span>
+        </a>
+
+        <nav aria-label="Navegación principal">
+            <ul class="nav-links">
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="asistente.html">Asistente IA</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html">Iniciar sesión</a></li>
+            </ul>
+        </nav>
+
+        <div class="accessibility">
+            <button type="button" id="theme-toggle" aria-pressed="false">
+                Modo oscuro
+            </button>
+
+            <button type="button" id="increase-text" aria-label="Aumentar tamaño del texto">
+                A+
+            </button>
+
+            <button type="button" id="reset-text" aria-label="Restablecer tamaño del texto">
+                A
+            </button>
+        </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+
+        <section class="hero" aria-labelledby="titulo-principal">
+
+            <div class="hero-content">
+
+                <p class="tag">INTELIGENCIA ARTIFICIAL INCLUSIVA</p>
+
+                <h1 id="titulo-principal">
+                    Potencia tu vida con
+                    <span>NEXUS AI</span>
+                </h1>
+
+                <p class="hero-description">
+                    Descubre una nueva forma de organizar tus
+                    actividades, mejorar tu productividad y
+                    explorar la inteligencia artificial mediante
+                    una experiencia digital accesible para todos.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="asistente.html" class="btn primary">
+                        Explorar asistente IA
+                    </a>
+
+                    <a href="dashboard.html" class="btn secondary">
+                        Mi panel de control
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image" aria-hidden="true">
+                <div class="ai-orb">
+                    <span>AI</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="features" aria-labelledby="funciones">
+
+            <h2 id="funciones">
+                Una tecnología diseñada para todos
+            </h2>
+
+            <p class="section-description">
+                Innovación, productividad y accesibilidad
+                en una sola plataforma.
+            </p>
+
+            <div class="cards">
+
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">🤖</span>
+                    <h3>Asistente inteligente</h3>
+                    <p>
+                        Interactúa con un asistente virtual
+                        y explora respuestas simuladas.
+                    </p>
+                    <a href="asistente.html">Explorar asistente</a>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">📊</span>
+                    <h3>Productividad digital</h3>
+                    <p>
+                        Organiza tus tareas, establece prioridades
+                        y controla tu progreso.
+                    </p>
+                    <a href="dashboard.html">Gestionar tareas</a>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">♿</span>
+                    <h3>Accesibilidad universal</h3>
+                    <p>
+                        Personaliza tu experiencia con modos de
+                        contraste, navegación por teclado y
+                        ajustes de texto.
+                    </p>
+                    <a href="#accesibilidad">Conocer la accesibilidad</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="info-section" id="accesibilidad">
+
+            <h2>Comprometidos con la accesibilidad</h2>
+
+            <p>
+                NEXUS AI incorpora principios de diseño inclusivo
+                basados en las pautas WCAG 2.2, promoviendo una
+                experiencia perceptible, operable, comprensible
+                y robusta.
+            </p>
+
+            <p>
+                Este sitio es un prototipo académico.
+                Las respuestas de inteligencia artificial son simuladas.
+            </p>
+
+        </section>
+
+        <p id="access-status" class="sr-only" role="status"></p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NEXUS AI | Proyecto académico</p>
+        <p>Innovación tecnológica y accesibilidad digital.</p>
+    </footer>
+
+</body>
+</html>
